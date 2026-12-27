@@ -2,7 +2,7 @@
 import os
 
 LINE = (
-    "I beeped three times over Tom's bacon; guests ate cereal in coats, "
+    "I beeped three times over Tom's Tuesday bacon; guests ate cereal in coats, "
     "flatmates voted 3-0, and Tom now cooks only under supervision."
 )
 
